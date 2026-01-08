@@ -1,6 +1,6 @@
 create database ps3;
 
-create table employee_rewards(
+create table Employee_rewards(
 Employee_ID int primary key,
 Employee_Name varchar(100),
 Department varchar(50),
